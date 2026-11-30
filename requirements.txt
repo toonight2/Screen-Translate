@@ -1,0 +1,7 @@
+mss>=10.2
+PyQt6>=6.12
+rapidocr>=3.10
+onnxruntime>=1.32
+requests>=2.34
+pillow>=13
+numpy>=2.5
