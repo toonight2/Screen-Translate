@@ -3,7 +3,10 @@
 Застосунок для Windows, який розпізнає текст на екрані й показує його
 переклад поверх знімка. Працює між українською та англійською.
 
-![Приклад роботи](docs/screenshot.png)
+![Приклад роботи](<img width="338" height="295" alt="main" src="https://github.com/user-attachments/assets/97a19d15-1691-4401-8c4f-ae642c7ffa71" />
+<img width="898" height="679" alt="Result" src="https://github.com/user-attachments/assets/2cca5a7f-4245-45cb-afba-71d6f66d5df8" />
+<img width="851" height="280" alt="Ref" src="https://github.com/user-attachments/assets/844e6667-a080-4fdc-8416-a11fb95732c6" />
+)
 <!-- [додайте скриншот або GIF] -->
 
 ## Можливості
